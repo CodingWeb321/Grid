@@ -1,0 +1,58 @@
+.layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas:
+    "header header"
+    "aside card"
+    "aside  main"
+    "footer footer";
+}
+header {
+  grid-area: header;
+}
+aside {
+  grid-area: aside;
+  border: 1px solid lightcoral;
+}
+
+main {
+  grid-area: main;
+}
+footer {
+  grid-area: footer;
+}
+.card {
+  grid-area: card;
+  display: flex;
+  gap: 10px;
+  border: 1px solid plum;
+  justify-content: space-evenly;
+}
+.itemFirst,
+.itemSecond,
+.itemThird {
+  border: 1px solid gray;
+  width: auto;
+  text-align: center;
+  margin: 2px 1px;
+  flex: 1;
+}
+
+header,
+footer {
+  width: 100%;
+  border: 2px solid rgb(250, 122, 2);
+  height: 100px;
+}
+
+p,
+h1,
+footer {
+  text-align: center;
+  padding-top: 2px;
+}
+
+h2 {
+  text-decoration: underline;
+}
